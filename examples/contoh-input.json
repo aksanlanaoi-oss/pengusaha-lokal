@@ -1,0 +1,9 @@
+{
+ "startup": "aplikasi catatan utang warung",
+ "segmen": "pemilik warung kecil",
+ "target_pelanggan_uji": 1000,
+ "harga": 29000,
+ "biaya_variabel": 5000,
+ "cac": 15000,
+ "biaya_tetap_bulanan": 2000000
+}
