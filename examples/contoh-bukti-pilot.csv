@@ -1,0 +1,13 @@
+orang_id,tanggal_pertama,kanal,wawancara,waitlist,mencoba,membayar,mengulang,order_berbayar,biaya_rp,waktu_menit,catatan
+CONTOH-01,2026-01-01,grup warga,1,1,1,1,1,2,5000,40,DATA CONTOH bukan pelanggan nyata
+CONTOH-02,2026-01-01,grup warga,1,1,1,1,0,1,5000,35,DATA CONTOH
+CONTOH-03,2026-01-02,status whatsapp,1,1,1,1,1,2,4000,38,DATA CONTOH
+CONTOH-04,2026-01-02,leaflet,1,1,1,1,0,1,6000,45,DATA CONTOH
+CONTOH-05,2026-01-03,grup warga,1,1,1,0,0,0,3000,30,DATA CONTOH mencoba belum membayar
+CONTOH-06,2026-01-03,komunitas,1,1,1,1,0,1,5000,33,DATA CONTOH
+CONTOH-07,2026-01-04,status whatsapp,1,1,0,0,0,0,1000,10,DATA CONTOH minat belum mencoba
+CONTOH-08,2026-01-04,grup warga,1,0,0,0,0,0,1000,12,DATA CONTOH wawancara saja
+CONTOH-09,2026-01-05,leaflet,1,1,1,1,1,2,5000,41,DATA CONTOH
+CONTOH-10,2026-01-05,komunitas,1,1,1,1,0,1,4500,36,DATA CONTOH
+CONTOH-11,2026-01-06,grup warga,1,1,1,1,0,1,5000,34,DATA CONTOH
+CONTOH-12,2026-01-06,status whatsapp,1,1,1,0,0,0,2500,28,DATA CONTOH
